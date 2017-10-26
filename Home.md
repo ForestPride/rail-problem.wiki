@@ -6,5 +6,6 @@ Forest set up GitHub repo.
 
 We started hashing out a user story in an effort to uncover any additional questions we might have for the customer on Tuesday.
 
-To do:
-
+To do before Tuesday:
+Both review user story we wrote today.
+Think about any additional questions for the customer.
